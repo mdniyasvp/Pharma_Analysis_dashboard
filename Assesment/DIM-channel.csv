@@ -1,0 +1,3 @@
+Column Name,Data Type,Non-null Count,Missing (%),Unique Values,Most Frequent Value,Notes / Cleaning Needed
+channel,Text,100%,0%,Likely = Number of channels,"e.g., ?Hospital?",Ensure consistent naming (no trailing spaces)
+channel_id,Whole Number,100%,0%,Unique IDs (Primary Key),?,Must be unique; set as key for relationships

@@ -1,0 +1,752 @@
+﻿City,City_ID,Customer Name,Customer_ID
+Aachen,362,Medhurst-Beer,364
+Aalen,534,Bartoletti-Altenwerth Pharm,536
+Achern,629,"Reynolds, Jast and Mante",631
+Achim,548,Mann-Waelchi Pharmacy,550
+Ahaus,731,"Yundt, Leuschke and Ward Pharma Plc",733
+Ahlen,486,Pfeffer-Kirlin Pharmacy,488
+Ahrensburg,497,"Schinner, Gaylord and Treutel Pharmaceutical Limited",499
+Aichach,535,Hane Ltd Pharmaceutical Ltd,537
+Albstadt,310,Powlowski-Buckridge Pharmacy,312
+Alsdorf,376,Wolff Group Pharmaceutical Ltd,378
+Altenburg,508,"Moen, Murazik and Smith Pharm",510
+Alzey,333,"Will, McGlynn and Fritsch Pharmaceutical Limited",335
+Amberg,627,Rohan Inc Pharmaceutical Limited,629
+Andernach,594,Stanton-Cole Pharma Plc,596
+Annaberg-Buchholz,702,"Herman, Rice and Rippin Pharm",704
+Ansbach,558,"Gerhold, Mills and Effertz",560
+Apolda,536,Mayert-Weber Pharmaceutical Ltd,538
+Arnsberg,626,Hayes-Kilback Pharma Plc,628
+Arnstadt,725,Boyer and Sons Pharmaceutical Ltd,727
+Aschaffenburg,513,"Hammes, Bashirian and Pacocha",515
+Aschersleben,386,West Group Pharma Plc,388
+Augsburg,237,Hill Ltd Pharmaceutical Limited,237
+Aurich,449,"Barrows, Zboncak and Reichert Pharm",451
+Backnang,202,Nader-Gaylord Pharmacy,202
+Bad Dürkheim,672,"Funk, Ratke and Heaney",674
+Bad Hersfeld,358,Botsford and Sons Pharma Plc,360
+Bad Homburg,611,White Inc Pharmacy,613
+Bad Honnef am Rhein,538,Balistreri Group Pharmacy,540
+Bad Kissingen,664,Miller-Satterfield Pharmaceutical Limited,666
+Bad Kreuznach,230,"Paucek, Keeling and Bruen Pharmaceutical Limited",230
+Bad Nauheim,450,"Effertz, Heaney and Tillman Pharma Plc",452
+Bad Neuenahr-Ahrweiler,704,"Buckridge, Hand and Hyatt Pharmaceutical Ltd",706
+Bad Oeynhausen,239,Ondricka-Waters Pharmaceutical Ltd,239
+Bad Oldesloe,459,"Prohaska, Bogisich and Gutkowski Pharm",461
+Bad Reichenhall,632,Gleason PLC Pharma Plc,634
+Bad Salzuflen,434,Mraz-Kutch Pharmacy,436
+Bad Salzungen,379,Graham and Sons Pharma Plc,381
+Bad Tölz,510,Lockman Ltd Pharma Plc,512
+Bad Vilbel,719,Kohler-Bednar Pharm,721
+Baden-Baden,439,Legros-Runte Pharmaceutical Ltd,441
+Baesweiler,271,"Parker, Green and Emmerich Pharma Plc",271
+Balingen,582,"Heathcote, Grant and Witting Pharmaceutical Limited",584
+Bamberg,280,Ondricka Ltd Pharmaceutical Ltd,281
+Barsinghausen,412,Ward Group Pharma Plc,414
+Baunatal,581,"Buckridge, Dach and Carroll Pharmaceutical Ltd",583
+Bautzen,283,"Funk, Ratke and Heaney Pharma Plc",284
+Bayreuth,437,"Nitzsche, Effertz and Maggio",439
+Beckum,709,"McClure, Zemlak and Dibbert Pharmacy",711
+Bełchatów,38,"Grimes, Jacobs and Durgan Pharm",38
+Bełżyce,194,Daugherty-Rempel Pharma Plc,194
+Bensheim,267,Schuppe Inc,267
+Bergheim,614,"Spinka, Schowalter and Conn",616
+Bergisch Gladbach,285,Konopelski-Blick,286
+Bergkamen,278,Homenick-Larson Pharmaceutical Ltd,279
+Berlin,732,"Kuphal, Herzog and Purdy",734
+Bernburg,637,Walsh-Brown Pharmaceutical Ltd,639
+Biała Podlaska,186,"Haag, Bradtke and Terry Pharmacy",186
+Białogard,137,Crona PLC Pharma Plc,137
+Białystok,67,Jast-Cruickshank Pharma Plc,67
+Biberach,244,Fritsch LLC Pharm,244
+Bielawa,168,Nader-Borer Pharma Plc,168
+Bielefeld,571,"Crist, Wisoky and Nolan Pharm",573
+Bielsk Podlaski,92,Kozey Ltd Pharmaceutical Ltd,92
+Bielsko-Biała,34,"Heathcote, Grant and Witting Pharm",34
+Bieruń Stary,200,Mraz-Kutch Pharm,200
+Bietigheim-Bissingen,290,"Balistreri, Torp and Gulgowski",291
+Biłgoraj,21,"Spinka, Schowalter and Conn Pharmaceutical Limited",21
+Bingen am Rhein,428,Welch-Orn Pharmacy,430
+Biskupiec,20,Lindgren-Simonis Pharm,20
+Bitterfeld,287,"Will, McGlynn and Fritsch Pharmaceutical Ltd",288
+Böblingen,512,Balistreri Group Pharm,514
+Bochnia,107,Hermiston and Sons Pharma Plc,107
+Bocholt,426,Leannon-West Pharmaceutical Limited,428
+Bochum,304,Sauer-Herzog Pharmaceutical Limited,305
+Bolesławiec,23,Jakubowski Inc Pharmaceutical Limited,23
+Bonn,357,"Steuber, Skiles and Kilback Pharmaceutical Limited",359
+Borken,282,"Kub, Von and Herzog Pharmaceutical Ltd",283
+Bornheim,567,Okuneva-Corkery Pharma Plc,569
+Bottrop,298,Streich PLC,299
+Bramsche,712,Konopelski-Blick Pharmaceutical Limited,714
+Brandenburg,682,Bosco-Marquardt Pharmaceutical Limited,684
+Braniewo,76,Trantow LLC Pharma Plc,76
+Braunschweig,718,"Heathcote, Grant and Witting Pharmacy",720
+Bremen,734,Mills Inc Pharmacy,736
+Bremerhaven,224,Moore PLC Pharm,224
+Bretten,272,Collins-Schmidt Pharmaceutical Limited,272
+Brilon,300,"Gleichner, Bahringer and Morar Pharmacy",301
+Bruchsal,595,Paucek PLC Pharm,597
+Brühl,481,Buckridge Inc Pharm,483
+Brwinów,33,Carter-Conn Pharma Plc,33
+Brzeg,31,"Hirthe, Williamson and Macejkovic Pharma Plc",31
+Brzeg Dolny,130,Heller-Abernathy,130
+Brzesko,179,Abernathy Group Pharmaceutical Limited,179
+Brzeszcze,124,Gottlieb-Cruickshank Pharma Plc,124
+Brzozów,182,Sauer and Sons Pharmaceutical Limited,182
+Bühl,603,Rosenbaum-Tromp Pharm,605
+Bünde,539,"Wintheiser, Breitenberg and Gottlieb",541
+Burg,391,"Barrows, Zboncak and Reichert Pharma Plc",393
+Burgdorf,487,Kreiger Inc,489
+Butzbach,530,Mraz-Kutch Pharma Plc,532
+Buxtehude,335,"Parisian, Hagenes and Skiles Pharmacy",337
+Bydgoszcz,116,Mills Inc Pharma Plc,116
+Bytom,161,Lockman-Welch Pharm,161
+Bytów,93,Bayer LLC Pharmaceutical Ltd,93
+Calw,519,Pfannerstill Group,521
+Castrop-Rauxel,605,"Romaguera, Moen and Hagenes Pharmacy",607
+Celle,366,Barton Ltd Pharmaceutical Limited,368
+Chełm,158,Kutch-Marks Pharm,158
+Chełmno,80,Welch-Orn,80
+Chełmża,39,"Balistreri, Torp and Gulgowski Pharmacy",39
+Chemnitz,631,Wehner-Stehr Pharm,633
+Chojnów,63,Rohan Inc,63
+Chorzów,45,Walsh-Brown Pharmacy,45
+Chrzanów,176,Gibson-Hill Pharma Plc,176
+Ciechanów,8,Leuschke PLC Pharmacy,8
+Ciechocinek,42,"Parisian, Hagenes and Skiles Pharma Plc",42
+Cieszyn,78,Leannon-West Pharmacy,78
+Cloppenburg,668,Breitenberg-Kuhn Pharma Plc,670
+Coburg,694,"Schmitt, Berge and Haley Pharmaceutical Ltd",696
+Coesfeld,245,Barrows-Kohler Pharma Plc,245
+Cologne,256,"Kuphal, D'Amore and Bode Pharm",256
+Cottbus,710,Cremin-Zemlak Pharmaceutical Limited,712
+Crailsheim,501,Runolfsson-Powlowski Pharmacy,503
+Cuxhaven,311,Zemlak-Witting,313
+Czeladź,4,Barton Ltd Pharma Plc,4
+Częstochowa,37,McCullough LLC Pharma Plc,37
+Człuchów,48,Veum-Kerluke Pharmacy,48
+Dąbrowa Górnicza,69,"Schinner, Gaylord and Treutel Pharmaceutical Ltd",69
+Dachau,480,Goldner-Tillman Pharm,482
+Darłowo,89,Kunze PLC Pharm,89
+Darmstadt,218,"Towne, Cummerata and Blanda Pharmaceutical Ltd",218
+Datteln,742,"Steuber, Skiles and Kilback Pharmacy",744
+Dęblin,49,Doyle-Tillman Pharmaceutical Ltd,49
+Deggendorf,313,Dach PLC,315
+Delbrück,741,"Blick, Pacocha and Schowalter Pharmaceutical Limited",743
+Delitzsch,258,VonRueden-Adams Pharm,258
+Delmenhorst,409,Funk PLC Pharm,411
+Derne,739,Hill-Daniel,741
+Dessau-Roßlau,233,"Runolfsson, Swaniawski and Jaskolski Pharmaceutical Limited",233
+Detmold,562,"Upton, Abernathy and Goodwin Pharmaceutical Limited",564
+Dietzenbach,303,Abernathy and Sons Pharmaceutical Limited,304
+Dillingen,469,"Pfannerstill, Upton and Balistreri Pharmacy",471
+Dingolfing,517,Koss Ltd Pharma Plc,519
+Dinslaken,576,"Buckridge, Hand and Hyatt",578
+Ditzingen,201,Fadel-West Pharmacy,201
+Donauwörth,500,Rogahn-Klein Pharm,502
+Dormagen,427,Durgan-Rice Pharmacy,429
+Dorsten,374,Veum and Sons Pharmaceutical Ltd,376
+Dortmund,410,Turner Ltd Pharmacy,412
+Dreieich,448,Skiles-McKenzie Pharmacy,450
+Dresden,680,Rutherford and Sons Pharmaceutical Ltd,682
+Duisburg,533,Breitenberg-Kuhn,535
+Dülmen,325,Denesik-Hintz Pharmaceutical Limited,327
+Düren,220,Stanton-Cole Pharmacy,220
+Düsseldorf,720,Jast-Cruickshank Pharmaceutical Ltd,722
+Eberswalde,472,Stehr-Champlin Pharmacy,474
+Ehingen an der Donau,691,White Inc Pharm,693
+Einbeck,660,Fahey-Prosacco Pharmaceutical Limited,662
+Eisenach,259,Kunze PLC Pharma Plc,259
+Elbląg,41,Osinski-Collins Pharmaceutical Ltd,41
+Ełk,82,Balistreri-Watsica Pharmacy,82
+Elmshorn,273,"Reynolds, Jast and Mante Pharm",273
+Emden,573,Welch-Orn Pharm,575
+Emmendingen,658,"Spinka, Schowalter and Conn Pharma Plc",660
+Emsdetten,531,Mills Inc Pharmaceutical Ltd,533
+Ennepetal,738,Steuber Ltd Pharmaceutical Limited,740
+Erding,580,"Kuphal, Herzog and Purdy Pharmaceutical Limited",582
+Erftstadt,684,Doyle-Tillman Pharm,686
+Erfurt,327,Schulist-Zulauf,329
+Erkelenz,650,Purdy Ltd,652
+Erkrath,678,Friesen Group Pharm,680
+Erlangen,263,Buckridge-Strosin Pharmaceutical Ltd,263
+Eschwege,252,Crist Inc Pharma Plc,252
+Eschweiler,222,Crona PLC Pharmacy,222
+Espelkamp,612,Paucek PLC,614
+Essen,552,Waelchi LLC Pharmaceutical Limited,554
+Esslingen,740,"Cormier, Dietrich and Zulauf Pharmaceutical Limited",742
+Ettlingen,231,"Fritsch, Hodkiewicz and Sipes Pharma Plc",231
+Euskirchen,407,"Reinger, Kihn and Goyette Pharma Plc",409
+Falkensee,488,"Wisozk, Brekke and Bartoletti Pharmacy",490
+Fellbach,334,VonRueden-Adams Pharmaceutical Limited,336
+Filderstadt,436,Fadel-West Pharmaceutical Ltd,438
+Flensburg,540,Jacobs-Jones Pharmaceutical Ltd,542
+Forchheim,490,Buckridge-Davis Pharmaceutical Limited,492
+Forst,502,"Kertzmann, Quitzon and Harris Pharmaceutical Limited",504
+Frankenthal,561,McDermott Inc Pharmacy,563
+Frankfurt,737,Corkery-Kovacek Pharma Plc,739
+Frankfurt (Oder),592,"Parker, Green and Emmerich Pharmacy",594
+Frechen,346,Roob PLC Pharmaceutical Limited,348
+Freiberg,392,Schaefer-Rolfson Pharma Plc,394
+Freiburg im Breisgau,630,Abernathy and Sons,632
+Freising,689,"Gleichner, Bahringer and Morar Pharmaceutical Limited",691
+Freital,675,Erdman PLC Pharma Plc,677
+Freudenstadt,560,"Kub, Von and Herzog Pharmaceutical Limited",562
+Friedberg,277,Funk and Sons Pharmacy,277
+Friedberg,277,Gibson-Hill Pharmaceutical Limited,278
+Friedrichsdorf,347,Senger-Kirlin Pharmaceutical Ltd,349
+Friedrichshafen,671,"Buckridge, Dach and Carroll",673
+Fulda,261,"Brakus, Rempel and Harber Pharmacy",261
+Fürstenfeldbruck,292,"Rosenbaum, Klein and Herzog Pharmaceutical Ltd",293
+Fürstenwalde,493,Fritsch-Hauck Pharm,495
+Fürth,204,Fritsch-Hauck Pharmaceutical Ltd,204
+Gaggenau,654,Leuschke PLC Pharm,656
+Garbsen,232,Schimmel-Waelchi Pharma Plc,232
+Gdańsk,14,"McClure, Zemlak and Dibbert Pharma Plc",14
+Gdynia,131,Rutherford and Sons,131
+Geesthacht,442,"Corkery, Trantow and Ferry Pharma Plc",444
+Geilenkirchen,291,Tillman Group Pharmaceutical Limited,292
+Geislingen an der Steige,411,Hermiston and Sons Pharmaceutical Ltd,413
+Geldern,205,"Bernier, Murphy and Rau Pharma Plc",205
+Gelsenkirchen,599,Keeling LLC Pharmaceutical Limited,601
+Georgsmarienhütte,699,Bashirian Group Pharmacy,701
+Gera,397,Steuber Ltd Pharm,399
+Geretsried,651,"Erdman, Senger and Oberbrunner Pharmaceutical Ltd",653
+Germering,269,Graham and Sons Pharm,269
+Germersheim,714,Schaefer-Rolfson Pharmacy,716
+Gevelsberg,422,Hermiston LLC Pharmaceutical Limited,424
+Gießen,545,Funk and Sons Pharm,547
+Gifhorn,601,Herman-Koss Pharmaceutical Ltd,603
+Gladbeck,491,Jakubowski Inc Pharmacy,493
+Gliwice,77,Hill Ltd,77
+Głubczyce,148,"Gerhold, Mills and Effertz Pharm",148
+Głuchołazy,81,Purdy Ltd Pharmaceutical Limited,81
+Głuszyca,146,Lesch PLC Pharmaceutical Ltd,146
+Gniew,22,Will and Sons Pharma Plc,22
+Gniezno,125,"Hansen, Fadel and Schroeder Pharm",125
+Goch,543,"Kshlerin, Ryan and Leuschke",545
+Göppingen,723,Feest PLC Pharmaceutical Limited,725
+Gorlice,113,Torp-Fisher Pharma Plc,113
+Görlitz,445,D'Amore and Sons Pharm,447
+Gorzów Wielkopolski,51,Raynor-Graham Pharmaceutical Limited,51
+Goslar,463,Kertzmann-Ward Pharmaceutical Limited,465
+Gostynin,120,"Gleichner, Bahringer and Morar Pharma Plc",120
+Gotha,275,"Steuber, Hills and Botsford",275
+Göttingen,456,"Roob, Ernser and Kub Pharmacy",458
+Greifswald,687,Boyer and Sons,689
+Greiz,577,"Parisian, Hagenes and Skiles Pharm",579
+Greven,265,"Kertzmann, Quitzon and Harris",265
+Grevenbroich,396,Torp-Fisher,398
+Griesheim,475,Kozey Ltd Pharma Plc,477
+Grimma,641,Nader-Borer Pharmaceutical Limited,643
+Grodzisk Mazowiecki,159,Schimmel-Waelchi Pharmaceutical Ltd,159
+Gronau,375,Kuhic LLC Pharmaceutical Limited,377
+Groß-Gerau,268,Okuneva-Corkery Pharm,268
+Grudziądz,46,"Schowalter, Runolfsson and VonRueden Pharmaceutical Ltd",46
+Gryfino,53,"Johnson, Friesen and Torphy Pharma Plc",53
+Gryfów Śląski,95,Hansen Group Pharm,95
+Gubin,11,Wolff Group Pharm,11
+Gummersbach,598,"Kutch, Daniel and Ortiz Pharm",600
+Günzburg,604,Carter-Conn Pharmaceutical Ltd,606
+Güstrow,649,Monahan Ltd Pharma Plc,651
+Gütersloh,378,"Grimes, Jacobs and Durgan Pharma Plc",380
+Haan,368,Cremin-Zemlak Pharma Plc,370
+Hagen,730,Fahey-Flatley,732
+Hajnówka,163,Barrows Inc,163
+Halberstadt,438,Kris LLC Pharmacy,440
+Haldensleben,344,"Fritsch, Hodkiewicz and Sipes Pharmacy",346
+Halle,729,Weber Ltd Pharmacy,731
+Hamburg,209,Barrows-Kohler Pharm,209
+Hameln,417,Watsica-Kovacek Pharmacy,419
+Hamm,424,"Schinner, Gaylord and Treutel Pharmacy",426
+Hamminkeln,688,Koch-Osinski Pharmacy,690
+Hanau,666,"Haag, Bradtke and Terry Pharm",668
+Hannover,547,Predovic LLC Pharmaceutical Ltd,549
+Harsewinkel,329,Trantow LLC Pharm,331
+Hattingen,498,Gottlieb-Koss Pharm,500
+Heide,226,Heller-Abernathy Pharma Plc,226
+Heidelberg,207,Beier PLC,207
+Heidenheim,620,Hoeger Ltd,622
+Heilbronn,701,Kling Inc Pharm,703
+Heiligenhaus,570,Kozey-Schroeder Pharm,572
+Heinsberg,467,Miller-Satterfield Pharm,469
+Helmstedt,749,Huels-Klein Pharmaceutical Ltd,751
+Hemer,506,"Johns, Mueller and Nitzsche Pharma Plc",508
+Hennigsdorf,342,Leffler-Russel Pharmaceutical Limited,344
+Heppenheim,525,"Bogan, Jacobs and Kris Pharmaceutical Ltd",527
+Herford,575,Ritchie-Rodriguez Pharmacy,577
+Herne,606,Buckridge-Davis Pharmaceutical Ltd,608
+Herrenberg,393,"Hansen, Fadel and Schroeder Pharmaceutical Ltd",395
+Herten,565,Kris LLC Pharmaceutical Limited,567
+Herzogenrath,659,"Leuschke, Waters and Schowalter Pharma Plc",661
+Hilden,248,Raynor LLC Pharm,248
+Hildesheim,679,"Corkery, Trantow and Ferry Pharm",681
+Hof,692,"Heathcote, Kovacek and Parker",694
+Hofheim,413,Gerlach LLC Pharmacy,415
+Hohen Neuendorf,279,Mraz Group Pharma Plc,280
+Holzminden,646,Erdman PLC,648
+Homburg,559,Mayert-Weber,561
+Horb am Neckar,402,Abernathy Group,404
+Höxter,667,Bosco-Marquardt Pharmaceutical Ltd,669
+Hoyerswerda,206,Parisian Ltd Pharmacy,206
+Hückelhoven,628,Beier PLC Pharm,630
+Hürth,686,Sauer and Sons Pharmacy,688
+Husum,453,"Watsica, Larson and Labadie Pharma Plc",455
+Ibbenbüren,458,"Lebsack, Yost and Heller Pharma Plc",460
+Idar-Oberstein,516,"Wuckert, Kreiger and Howell",518
+Idstein,246,Runte-Marquardt Pharmacy,246
+Ilmenau,586,"Pfannerstill, Upton and Balistreri Pharm",588
+Ingelheim,479,Predovic LLC Pharmaceutical Limited,481
+Ingolstadt,476,"Moen, Murazik and Smith Pharmaceutical Ltd",478
+Inowrocław,7,"Blick, Pacocha and Schowalter",7
+Iserlohn,423,"Ondricka, Rosenbaum and Beahan Pharm",425
+Itzehoe,433,Kling Inc,435
+Jarosław,86,"Upton, Abernathy and Goodwin Pharmaceutical Ltd",86
+Jawor,100,Kozey-Schroeder,100
+Jaworzno,181,"Effertz, Heaney and Tillman Pharmaceutical Ltd",181
+Jelcz-Laskowice,190,Pfannerstill Group Pharmaceutical Ltd,190
+Jelenia Góra,174,Parisian Ltd Pharm,174
+Jena,492,Fahey-Prosacco Pharmacy,494
+Jülich,235,Lemke Ltd Pharmaceutical Limited,235
+Kaarst,238,Pfannerstill Group Pharmaceutical Limited,238
+Kaiserslautern,721,Schaden-Hirthe,723
+Kalisz,164,"Towne, Cummerata and Blanda Pharm",164
+Kamen,621,"Blanda, Stehr and Gleason Pharmaceutical Ltd",623
+Kamień Pomorski,55,Schaefer LLC Pharmacy,55
+Kamp-Lintfort,642,Bashirian-Kassulke Pharmacy,644
+Karlsruhe,461,Dach Ltd Pharma Plc,463
+Kassel,468,Haley PLC Pharmacy,470
+Katowice,187,Waelchi LLC Pharmacy,187
+Kaufbeuren,213,Spencer-Jerde Pharmaceutical Limited,213
+Kehl,345,Corkery-Kovacek Pharm,347
+Kelkheim (Taunus),655,"Upton, Abernathy and Goodwin Pharm",657
+Kempen,521,"Wunsch, Mills and Walter Pharm",523
+Kempten,579,"Daniel, Baumbach and Nitzsche Pharmacy",581
+Kerpen,727,Nader-Borer Pharm,729
+Kętrzyn,167,Walter Ltd,167
+Kęty,36,Rowe PLC Pharmaceutical Ltd,36
+Kevelaer,381,Emard-O'Connell Pharmaceutical Ltd,383
+Kiel,446,Lockman-Welch,448
+Kielce,102,"Wunsch, Mills and Walter",102
+Kirchheim unter Teck,633,Smith Inc Pharmacy,635
+Kitzingen,524,Hartmann-Wolf Pharmaceutical Limited,526
+Kleve,482,Kihn Group,484
+Kłodzko,43,"Schmitt, Berge and Haley Pharma Plc",43
+Kluczbork,99,West Group Pharmacy,99
+Koblenz,367,Kutch-Marks Pharma Plc,369
+Kobyłka,127,Senger-Kirlin Pharmacy,127
+Kołobrzeg,114,Botsford and Sons Pharmaceutical Ltd,114
+Königs Wusterhausen,696,Lesch PLC Pharma Plc,698
+Königsbrunn,447,Reilly Ltd Pharma Plc,449
+Königswinter,330,Marquardt-Ryan Pharm,332
+Konstancin-Jeziorna,128,Leffler-Russel Pharm,128
+Konstanz,514,Schmitt LLC Pharma Plc,516
+Korbach,578,Purdy Ltd Pharm,580
+Kórnik,171,"McClure, Zemlak and Dibbert Pharmaceutical Limited",171
+Kornwestheim,398,Schulist-Zulauf Pharmaceutical Ltd,400
+Koronowo,133,Rogahn-Klein Pharmacy,133
+Korschenbroich,635,"Wiegand, Jast and Yost",637
+Kościan,101,"Koch, Borer and Hagenes",101
+Kostrzyn nad Odrą,123,Okuneva-Corkery,123
+Koszalin,142,Zemlak Group Pharmaceutical Limited,142
+Kraków,10,Bashirian-Kassulke Pharma Plc,10
+Krapkowice,30,"Leuschke, Waters and Schowalter Pharmaceutical Ltd",30
+Krefeld,404,Sipes and Sons Pharmaceutical Limited,406
+Kreuztal,214,Kutch-Marks Pharmaceutical Limited,214
+Krotoszyn,141,"Harris, Daugherty and Okuneva Pharma Plc",141
+Krynica,184,Rohan PLC Pharmaceutical Limited,184
+Krzeszowice,177,Gerlach LLC,177
+Kulmbach,522,"Hahn, Rutherford and Gislason Pharm",524
+Kutno,88,"Kilback, Beer and Batz Pharma Plc",88
+Kwidzyn,115,Crona Group Pharma Plc,115
+Laatzen,744,Mante-Grady Pharmaceutical Ltd,746
+Lage,306,McCullough LLC Pharmaceutical Ltd,308
+Lampertheim,703,Beier PLC Pharma Plc,705
+Łańcut,180,Vandervort LLC Pharma Plc,180
+Landau,745,Trantow LLC Pharmacy,747
+Landsberg,619,Veum and Sons Pharmaceutical Limited,621
+Landshut,249,"Hirthe, Williamson and Macejkovic Pharmacy",249
+Langen,583,Romaguera-Fay Pharmaceutical Ltd,585
+Langenfeld,542,West Group Pharm,544
+Langenhagen,312,Kozey-Schroeder Pharma Plc,314
+Lauf,624,"Koch, Borer and Hagenes Pharmaceutical Ltd",626
+Łaziska Górne,16,"Hahn, Rutherford and Gislason Pharmaceutical Limited",16
+Lębork,147,Bosco-Marquardt Pharm,147
+Łęczna,97,"Paucek, Keeling and Bruen Pharm",97
+Łęczyca,47,"Beahan, Littel and Ondricka Pharmacy",47
+Leer,690,Heidenreich Group Pharmacy,692
+Legnica,191,Buckridge-Davis,191
+Lehrte,294,"Armstrong, Medhurst and Bogisich Pharmacy",295
+Leichlingen,361,Durgan-Rice Pharmaceutical Ltd,363
+Leimen,724,Watsica-Kovacek Pharmaceutical Ltd,726
+Leinfelden-Echterdingen,389,Rogahn-Klein Pharma Plc,391
+Leipzig,665,"Torphy, Pfeffer and Jakubowski Pharmaceutical Ltd",667
+Lemgo,722,Carter-Conn Pharm,724
+Lennestadt,743,Hoeger Ltd Pharm,745
+Leonberg,591,McDermott Group Pharmacy,593
+Leverkusen,489,Lemke Ltd Pharma Plc,491
+Lichtenfels,340,Kris LLC Pharmaceutical Ltd,342
+Limburg,617,"Torphy, Pfeffer and Jakubowski Pharm",619
+Lindau,210,McDermott Group Pharmaceutical Ltd,210
+Lingen,296,Leffler-Russel Pharmaceutical Ltd,297
+Lippstadt,511,"Wuckert, Kreiger and Howell Pharma Plc",513
+Łódź,26,Nader-Gaylord Pharmaceutical Ltd,26
+Lohmar,639,Quigley-Heathcote Pharmaceutical Ltd,641
+Lohne,250,D'Amore and Sons Pharmacy,250
+Löhne,608,Koss Ltd Pharmaceutical Ltd,610
+Łomża,112,Moore PLC Pharmaceutical Ltd,112
+Lörrach,640,Rowe PLC,642
+Lubaczów,28,Mante-Grady Pharm,28
+Lubartów,143,"Bogan, Jacobs and Kris Pharmacy",143
+Lübbecke,354,Homenick-Larson,356
+Lübeck,420,Kohler-Bednar Pharmaceutical Ltd,422
+Lublin,1,"Zieme, Doyle and Kunze",1
+Luboń,61,"Buckridge, Dach and Carroll Pharmaceutical Limited",61
+Lubsko,117,Herman-Koss Pharm,117
+Luckenwalde,685,Smith Inc Pharm,687
+Lüdenscheid,364,Rosenbaum-Tromp Pharmacy,366
+Ludwigsburg,602,"Block, Thiel and Kuphal Pharmaceutical Limited",604
+Ludwigsfelde,234,"Denesik, Walter and Beatty Pharmacy",234
+Ludwigshafen,584,"Wiegand, Jast and Yost Pharmaceutical Ltd",586
+Łuków,193,Ritchie-Rodriguez Pharm,193
+Lüneburg,227,Monahan Ltd Pharmaceutical Ltd,227
+Lünen,662,Gerlach PLC Pharmaceutical Ltd,664
+Lwówek Śląski,18,Koss Ltd Pharmaceutical Limited,18
+Magdeburg,332,"Johns, Mueller and Nitzsche",334
+Maintal,219,Rohan and Sons Pharmaceutical Limited,219
+Mainz,326,Dach PLC Pharm,328
+Malbork,139,"Nitzsche, Effertz and Maggio Pharmacy",139
+Mannheim,254,Heidenreich Group Pharm,254
+Marburg,419,Collins-Schmidt Pharma Plc,421
+Marktoberdorf,550,Kozey-Emmerich Pharmacy,552
+Marl,221,Botsford and Sons,221
+Mechernich,328,Sauer and Sons,330
+Meerbusch,443,Osinski-Botsford Pharm,445
+Meiningen,454,Friesen Group,456
+Meißen,242,"Harris, Daugherty and Okuneva Pharmaceutical Limited",242
+Melle,370,Abernathy Group Pharmacy,372
+Memmingen,297,"Beahan, Littel and Ondricka",298
+Meppen,505,Rutherford and Sons Pharm,507
+Merseburg,257,Weber Ltd Pharmaceutical Ltd,257
+Merzig,656,Feest-Kshlerin Pharma Plc,658
+Meschede,647,"Langworth, Olson and Satterfield Pharmacy",649
+Mettmann,706,Lockman Ltd Pharm,708
+Miastko,145,Cassin PLC Pharmacy,145
+Międzyrzec Podlaski,74,Denesik-Hintz Pharm,74
+Międzyrzecz,151,Zemlak-Witting Pharmacy,151
+Mielec,138,Kreiger Inc Pharma Plc,138
+Mikołów,110,Funk PLC Pharmaceutical Limited,110
+Milanówek,64,"Wintheiser, Breitenberg and Gottlieb Pharmaceutical Limited",64
+Minden,262,"Casper, Hyatt and Jakubowski Pharmacy",262
+Mława,198,Reilly Ltd,198
+Moers,284,Hermiston LLC Pharm,285
+Mönchengladbach,350,Ward Group Pharm,352
+Mörfelden-Walldorf,496,"Koelpin, Luettgen and Abernathy Pharmaceutical Ltd",498
+Mosbach,464,Herman-Koss Pharmaceutical Limited,466
+Mühlacker,673,Crist LLC,675
+Mühldorf,247,Cassin PLC Pharma Plc,247
+Mühlhausen,371,Upton PLC Pharmaceutical Limited,373
+Mülheim,600,Fritsch LLC Pharmaceutical Ltd,602
+Munich,693,Upton PLC Pharma Plc,695
+Münster,528,"Wunsch, Mills and Walter Pharmaceutical Limited",530
+Mysłowice,196,Fritsch-Hauck Pharma Plc,196
+Nakło nad Notecią,52,Koss-Beier,52
+Naumburg,394,"Towne, Cummerata and Blanda Pharmaceutical Limited",396
+Neckarsulm,526,Legros-Runte Pharmaceutical Limited,528
+Nettetal,645,"Watsica, Larson and Labadie Pharmaceutical Ltd",647
+Neu Isenburg,363,Daugherty-Rempel Pharm,365
+Neubrandenburg,625,Walter Ltd Pharmaceutical Limited,627
+Neuburg,661,"Casper, Hyatt and Jakubowski Pharmaceutical Ltd",663
+Neumarkt,563,Lindgren-Simonis Pharmacy,565
+Neumünster,644,Hill-Daniel Pharmaceutical Ltd,646
+Neunkirchen,276,Bayer LLC Pharm,276
+Neuruppin,352,Buckridge-Strosin Pharma Plc,354
+Neuss,359,"Schowalter, Runolfsson and VonRueden Pharmaceutical Limited",361
+Neustadt,305,Crist LLC Pharma Plc,307
+Neustadt,305,Feest PLC Pharmaceutical Ltd,306
+Neustadt am Rübenberge,382,Schulist LLC Pharmaceutical Limited,384
+Neu-Ulm,733,Tillman Group Pharma Plc,735
+Neuwied,349,"Harris, Daugherty and Okuneva Pharm",351
+Nidzica,9,Miller-Satterfield Pharma Plc,9
+Niederkassel,360,Gleason PLC Pharmaceutical Limited,362
+Niepołomice,98,Schaefer-Rolfson,98
+Norden,395,Franecki Inc Pharmacy,397
+Nordenham,527,Pfeffer-Hodkiewicz,529
+Norderstedt,343,Kihn Group Pharmaceutical Limited,345
+Nordhausen,574,Feest-Roob Pharmacy,576
+Nordhorn,266,"Denesik, Walter and Beatty",266
+Northeim,215,"Nitzsche, Effertz and Maggio Pharmaceutical Limited",215
+Nowa Sól,104,"Sanford, Franecki and Greenholt",104
+Nowe Miasto Lubawskie,71,Stehr-Champlin Pharmaceutical Limited,71
+Nowy Targ,150,"Brakus, Rempel and Harber Pharma Plc",150
+Nuremberg,716,McCullough LLC Pharmaceutical Limited,718
+Nürtingen,348,Hane Ltd,350
+Nysa,60,Schmitt LLC Pharm,60
+Oberhausen,457,"Bernier, Murphy and Rau Pharmaceutical Limited",459
+Obertshausen,715,"Beer, Kohler and Beatty Pharmacy",717
+Oberursel,286,"Beer, Kohler and Beatty",287
+Oborniki,178,Kuhic LLC Pharma Plc,178
+Oelde,616,Harris-Conroy Pharm,618
+Oer-Erkenschwick,319,"Roob, Ernser and Kub Pharmaceutical Ltd",321
+Offenburg,674,Marquardt PLC Pharmaceutical Ltd,676
+Olching,274,Schimmel-Waelchi Pharmaceutical Limited,274
+Oldenburg,695,"Nolan, DuBuque and Schultz",697
+Olecko,6,Runte-Marquardt Pharmaceutical Ltd,6
+Olpe,585,Schaefer Group,587
+Olsztyn,5,Keeling LLC Pharmacy,5
+Opoczno,84,Kertzmann-Ward Pharma Plc,84
+Opole,73,Haley PLC Pharmaceutical Limited,73
+Oranienburg,318,Gulgowski-Vandervort Pharma Plc,320
+Osnabrück,228,Walsh-Brown Pharma Plc,228
+Osterholz-Scharmbeck,351,"Haag, Bradtke and Terry",353
+Osterode,499,Feest-Roob Pharmaceutical Limited,501
+Ostfildern,700,"Rodriguez, Stokes and Dickens",702
+Ostrołęka,105,Steuber Ltd Pharmacy,105
+Ostrów Mazowiecka,12,"Denesik, Walter and Beatty Pharma Plc",12
+Ostrowiec Świętokrzyski,118,Kling Inc Pharmaceutical Ltd,118
+Oświęcim,108,Monahan Ltd,108
+Otwock,170,"Casper, Hyatt and Jakubowski Pharmaceutical Limited",170
+Overath,425,"Reinger, Kihn and Goyette Pharmaceutical Limited",427
+Ozimek,121,Erdman PLC Pharmacy,121
+Pabianice,169,Botsford PLC Pharmacy,169
+Paderborn,636,Parisian Ltd Pharma Plc,638
+Papenburg,408,Welch-Langworth Pharm,410
+Parchim,295,"Rosenbaum, Klein and Herzog Pharma Plc",296
+Passau,623,Armstrong Inc Pharma Plc,625
+Peine,707,Huels-Klein,709
+Petershagen,677,Goldner-Tillman Pharmacy,679
+Pfaffenhofen,465,Armstrong Inc Pharm,467
+Pforzheim,416,Bashirian Group,418
+Pfungstadt,643,Wolff Group,645
+Piastów,25,Mraz Group Pharmacy,25
+Pinneberg,509,Yundt-Crona Pharm,511
+Piotrków Trybunalski,72,Mann-Waelchi Pharm,72
+Pirmasens,406,Prohaska-Kuhic Pharma Plc,408
+Pirna,355,"Kirlin, Hamill and Dickinson Pharmaceutical Limited",357
+Plauen,369,Hermiston and Sons Pharmacy,371
+Pleszew,189,"Reynolds, Jast and Mante Pharma Plc",189
+Plettenberg,405,Zemlak-Witting Pharmaceutical Limited,407
+Płock,165,"Wiegand, Jast and Yost Pharma Plc",165
+Połaniec,132,Lockman Ltd,132
+Police,155,Bartoletti-Altenwerth,155
+Porta Westfalica,421,Turner Ltd,423
+Potsdam,430,Osinski-Collins Pharma Plc,432
+Poznań,40,Will and Sons Pharmaceutical Limited,40
+Prabuty,44,"Funk, Ratke and Heaney Pharmacy",44
+Prenzlau,399,Rohan and Sons Pharma Plc,401
+Prudnik,192,Balistreri Group Pharmaceutical Ltd,192
+Pruszków,156,Buckridge-Strosin Pharmaceutical Limited,156
+Przemyśl,85,Streich PLC Pharmaceutical Limited,85
+Przeworsk,111,Spencer-Jerde Pharmacy,111
+Puławy,136,"Cormier, Dietrich and Zulauf Pharma Plc",136
+Pulheim,270,Pfeffer-Hodkiewicz Pharm,270
+Pułtusk,68,"Hills, Stroman and Ernser Pharm",68
+Radebeul,553,Sipes and Sons Pharma Plc,555
+Radolfzell am Bodensee,495,Streich PLC Pharm,497
+Radom,13,Breitenberg-Kuhn Pharmacy,13
+Rastatt,308,Koss-Beier Pharmaceutical Limited,310
+Rathenow,529,Gulgowski-Vandervort Pharm,531
+Ratingen,353,"Kilback, Beer and Batz",355
+Ravensburg,432,"Johnson, Friesen and Torphy Pharm",434
+Rawa Mazowiecka,183,"Erdman, Senger and Oberbrunner Pharm",183
+Recklinghausen,676,Runolfsson-Halvorson Pharmacy,678
+Regensburg,452,"Effertz, Heaney and Tillman Pharm",454
+Reinbek,555,Murray PLC Pharma Plc,557
+Remscheid,532,Block-Romaguera,534
+Rendsburg,466,Barton Ltd Pharm,468
+Reszel,144,"Kertzmann, Quitzon and Harris Pharma Plc",144
+Reutlingen,683,Botsford PLC,685
+Rheda-Wiedenbrück,546,"Hills, Stroman and Ernser",548
+Rheinbach,203,McKenzie-Zemlak Pharm,203
+Rheinberg,264,Runolfsson-Halvorson Pharm,264
+Rheine,322,"Sanford, Franecki and Greenholt Pharmaceutical Ltd",324
+Rheinfelden (Baden),607,Osinski-Collins,609
+Riesa,415,"Cormier, Dietrich and Zulauf Pharmacy",417
+Rietberg,462,Funk PLC Pharma Plc,464
+Rinteln,388,Ondricka-Waters Pharmaceutical Limited,390
+Rodgau,708,Schaefer Group Pharmaceutical Ltd,710
+Rosenheim,429,Emard-O'Connell Pharm,431
+Rösrath,494,Leannon-West,496
+Rostock,314,"Kshlerin, Ryan and Leuschke Pharm",316
+Roth,217,Koss-Beier Pharmacy,217
+Rottweil,634,Vandervort LLC Pharmaceutical Ltd,636
+Ruda Śląska,119,"Bernier, Murphy and Rau Pharmaceutical Ltd",119
+Rudolstadt,728,Bayer LLC,730
+Rumia,87,"Greenholt, Donnelly and O'Reilly Pharmaceutical Limited",87
+Rybnik,3,Medhurst-Beer Pharmaceutical Limited,3
+Rypin,154,"Beer, Kohler and Beatty Pharmaceutical Ltd",154
+Rzeszów,27,Heidenreich Group Pharmaceutical Ltd,27
+Saalfeld,316,Ondricka Ltd,318
+Saarbrücken,321,Raynor-Graham Pharma Plc,323
+Saarlouis,483,Dach Ltd Pharm,485
+Salzgitter,299,Kreiger Inc Pharm,300
+Salzkotten,223,"Leuschke, Waters and Schowalter Pharmacy",223
+Salzwedel,315,"Beahan, Littel and Ondricka Pharma Plc",317
+Sandomierz,54,Koch-Osinski Pharm,54
+Sangerhausen,735,Gottlieb-Koss Pharmacy,737
+Sankt Augustin,503,Koch-Osinski Pharmaceutical Ltd,505
+Sankt Ingbert,338,Jast-Cruickshank Pharmacy,340
+Sankt Wendel,336,"Paucek, Keeling and Bruen Pharma Plc",338
+Schleswig,587,Kuhic LLC,589
+Schloß Holte-Stukenbrock,588,Crona PLC Pharmaceutical Ltd,590
+Schmallenberg,403,"Steuber, Hills and Botsford Pharma Plc",405
+Schönebeck,243,Reichel Inc Pharm,243
+Schorndorf,451,"Herman, Rice and Rippin Pharmaceutical Limited",453
+Schwabach,610,Gottlieb-Cruickshank Pharm,612
+Schwäbisch Gmünd,652,Cummings LLC,654
+Schwäbisch Hall,418,Rohan PLC Pharmacy,420
+Schwandorf,474,"Hirthe, Williamson and Macejkovic",476
+Schwedt (Oder),293,Jacobs-Jones Pharma Plc,294
+Schweinfurt,380,Mraz Group Pharmaceutical Limited,382
+Schwelm,557,"Hammes, Bashirian and Pacocha Pharmacy",559
+Schwerin,241,Reinger Group Pharmaceutical Limited,241
+Schwerte,240,Franecki Inc Pharma Plc,240
+Seelze,572,Hill Ltd Pharma Plc,574
+Selm,383,Pfeffer-Kirlin Pharmaceutical Limited,385
+Senftenberg,384,Buckridge Inc Pharmaceutical Limited,386
+Siedlce,66,"Moen, Murazik and Smith",66
+Siegburg,288,Heller-Abernathy Pharmaceutical Limited,289
+Siegen,387,Balistreri-Watsica Pharma Plc,389
+Siemiatycze,122,Yundt-Crona Pharmaceutical Ltd,122
+Sieradz,153,"Runolfsson, Swaniawski and Jaskolski Pharmacy",153
+Sigmaringen,281,Daugherty-Rempel Pharmaceutical Limited,282
+Sindelfingen,455,Reilly Ltd Pharmacy,457
+Sinsheim,320,Waelchi LLC Pharm,322
+Skierniewice,199,Stanton-Cole,199
+Sobótka,129,Nader-Gaylord Pharmaceutical Limited,129
+Soest,544,Senger-Kirlin Pharma Plc,546
+Solingen,212,Zemlak Group Pharmacy,212
+Sömmerda,400,"Rodriguez, Stokes and Dickens Pharma Plc",402
+Sondershausen,365,Marquardt-Ryan Pharma Plc,367
+Sonneberg,748,"Wisozk, Brekke and Bartoletti",750
+Sonthofen,746,Mante-Grady Pharma Plc,748
+Sopot,58,"Romaguera, Moen and Hagenes Pharmaceutical Limited",58
+Sosnowiec,109,"Steuber, Skiles and Kilback Pharma Plc",109
+Speyer,441,Barrows Inc Pharmaceutical Limited,443
+Springe,372,Hayes-Kilback Pharmaceutical Limited,374
+Sprockhövel,537,Powlowski-Buckridge,539
+Stade,663,Vandervort LLC Pharm,665
+Stadthagen,236,"Gerhold, Mills and Effertz Pharma Plc",236
+Starnberg,216,"Blanda, Stehr and Gleason Pharma Plc",216
+Starogard Gdański,173,"Ondricka, Rosenbaum and Beahan",173
+Stary Sącz,103,Crist Inc,103
+Staßfurt,622,McDermott Inc Pharma Plc,624
+Steinfurt,208,Wehner-Stehr,208
+Steinheim am Main,317,"Daniel, Baumbach and Nitzsche",319
+Stendal,473,Schaefer LLC Pharma Plc,475
+Stolberg,504,Cartwright-Fay,506
+Stralsund,638,Kozey Ltd Pharmacy,640
+Straubing,460,"Erdman, Senger and Oberbrunner Pharmacy",462
+Strausberg,698,Raynor LLC Pharmaceutical Limited,700
+Strzegom,91,Hermiston LLC,91
+Stuttgart,356,"Zieme, Doyle and Kunze Pharm",358
+Suhl,593,Will and Sons Pharmacy,595
+Sundern,564,Cummings LLC Pharmaceutical Ltd,566
+Suwałki,195,"Roob, Ernser and Kub Pharmaceutical Limited",195
+Świdnica,24,Schaden-Hirthe Pharmaceutical Ltd,24
+Świdnik,29,Feest-Kshlerin Pharmaceutical Ltd,29
+Świecie,2,Feest PLC,2
+Świedbodzin,197,Roob PLC,197
+Świnoujście,50,Ondricka Ltd Pharmacy,50
+Szczecin,160,"Kuphal, D'Amore and Bode Pharmaceutical Ltd",160
+Szczytno,65,Pfeffer-Hodkiewicz Pharmaceutical Ltd,65
+Tarnobrzeg,56,Funk and Sons Pharmaceutical Limited,56
+Tarnów,166,Lemke Ltd Pharm,166
+Tarnowskie Góry,15,Block-Romaguera Pharmaceutical Limited,15
+Taunusstein,478,"Block, Thiel and Kuphal Pharm",480
+Teltow,385,Barrows Inc Pharmacy,387
+Tönisvorst,520,Jakubowski Inc Pharma Plc,522
+Torgau,390,Gerlach LLC Pharma Plc,392
+Toruń,134,"Crist, Wisoky and Nolan Pharmaceutical Ltd",134
+Traunstein,440,Schuppe Inc Pharm,442
+Trier,609,Reichel Inc,611
+Troisdorf,657,Gibson-Hill,659
+Trzebnica,59,Hartmann-Wolf,59
+Trzemeszno,172,Romaguera-Fay Pharmaceutical Limited,172
+Tübingen,260,"Langworth, Olson and Satterfield Pharm",260
+Tuttlingen,301,"Zieme, Doyle and Kunze Pharmacy",302
+Tychy,185,Schulist-Zulauf Pharm,185
+Uelzen,323,Fahey-Flatley Pharmaceutical Ltd,325
+Ulm,477,Mann-Waelchi Pharma Plc,479
+Unna,670,McKenzie-Zemlak Pharma Plc,672
+Unterschleißheim,590,"Romaguera, Moen and Hagenes Pharm",592
+Ustka,152,Powlowski-Buckridge Pharma Plc,152
+Ustroń,126,Schaefer Group Pharmaceutical Limited,126
+Vaihingen an der Enz,653,Kihn Group Pharm,655
+Vechta,377,Zemlak Group Pharm,379
+Velbert,541,Feest-Kshlerin,543
+Verl,225,Rowe PLC Pharm,225
+Viernheim,484,Medhurst-Beer Pharm,486
+Viersen,471,Crona Group,473
+Villingen-Schwenningen,613,"Greenholt, Donnelly and O'Reilly Pharmaceutical Ltd",615
+Völklingen,302,Crist Inc Pharmaceutical Ltd,303
+Wągrowiec,17,D'Amore and Sons,17
+Waiblingen,341,"Koch, Borer and Hagenes Pharm",343
+Wałbrzych,162,"Nolan, DuBuque and Schultz Pharm",162
+Wałcz,35,Boyer and Sons Pharmaceutical Limited,35
+Waldshut-Tiengen,255,"Armstrong, Medhurst and Bogisich Pharmaceutical Ltd",255
+Waltrop,307,"Sanford, Franecki and Greenholt Pharma Plc",309
+Wangen im Allgäu,568,Cartwright-Fay Pharmaceutical Ltd,570
+Warendorf,331,Hansen Group Pharmacy,333
+Warka,70,Graham and Sons Pharmacy,70
+Warsaw,149,Welch-Langworth,149
+Warstein,597,"Wintheiser, Breitenberg and Gottlieb Pharma Plc",599
+Wedel,414,Raynor-Graham,416
+Wegberg,485,Terry-Kub Pharmaceutical Ltd,487
+Węgorzewo,57,Marquardt-Ryan Pharmaceutical Ltd,57
+Weil am Rhein,648,Reinger Group Pharma Plc,650
+Weilheim,736,Rohan Inc Pharm,738
+Weimar,554,Terry-Kub Pharma Plc,556
+Weingarten,717,Hermiston LLC Pharmaceutical Ltd,719
+Weinheim,435,"Prohaska, Bogisich and Gutkowski Pharmaceutical Limited",437
+Weißenburg,251,"Kirlin, Hamill and Dickinson Pharma Plc",251
+Weißenfels,470,Cassin PLC Pharmaceutical Limited,472
+Weiterstadt,681,Roob PLC Pharm,683
+Werl,339,Block-Romaguera Pharmacy,341
+Wermelskirchen,697,"Crist, Wisoky and Nolan Pharmaceutical Limited",699
+Wernigerode,615,"Nolan, DuBuque and Schultz Pharmacy",617
+Wesel,507,Murray PLC,509
+Wesseling,289,"Kuphal, D'Amore and Bode Pharmacy",290
+Westerstede,431,Skiles-McKenzie Pharmaceutical Limited,433
+Wetter (Ruhr),324,Marquardt PLC,326
+Wetzlar,726,"Bogan, Jacobs and Kris Pharmaceutical Limited",728
+Wiehl,253,Denesik-Hintz Pharma Plc,253
+Wieliczka,140,"Lebsack, Yost and Heller Pharmaceutical Limited",140
+Wiesbaden,373,Runolfsson-Powlowski Pharmaceutical Limited,375
+Wiesloch,711,Osinski-Botsford Pharmacy,713
+Wilhelmshaven,596,Harris-Conroy Pharmacy,598
+Willich,309,Crist Ltd Pharma Plc,311
+Winnenden,669,"Brakus, Rempel and Harber Pharm",671
+Winsen,549,Sauer-Herzog Pharmacy,551
+Wisła,106,Prohaska-Kuhic Pharmacy,106
+Wismar,556,Veum-Kerluke Pharma Plc,558
+Witten,337,Quigley-Heathcote Pharm,339
+Wittenberg,713,Runte-Marquardt Pharm,715
+Wittlich,551,"Yundt, Leuschke and Ward",553
+Wittmund,618,Prohaska-Kuhic Pharmaceutical Limited,620
+Włocławek,96,Beier PLC Pharmacy,96
+Wolfenbüttel,401,"Hahn, Rutherford and Gislason Pharmacy",403
+Wolfsburg,211,"Hansen, Fadel and Schroeder Pharma Plc",211
+Wolsztyn,188,Feest-Roob Pharmaceutical Ltd,188
+Worms,523,Leuschke PLC Pharmaceutical Ltd,525
+Wrocław,90,Lesch PLC Pharmacy,90
+Wschowa,79,"Kub, Von and Herzog Pharmacy",79
+Wunstorf,705,Hartmann-Wolf Pharmacy,707
+Wuppertal,566,"Koelpin, Luettgen and Abernathy Pharmacy",568
+Würselen,518,Kozey-Emmerich,520
+Würzburg,589,"Blick, Pacocha and Schowalter Pharmacy",591
+Zabrze,157,Ward Group Pharmaceutical Limited,157
+Zakopane,32,Emard-O'Connell Pharmacy,32
+Żary,175,Hayes-Kilback Pharmaceutical Ltd,175
+Zbąszyń,75,"Rosenbaum, Klein and Herzog",75
+Zeitz,229,Kris LLC Pharm,229
+Zgorzelec,94,"Buckridge, Hand and Hyatt Pharma Plc",94
+Ziębice,83,"Herman, Rice and Rippin",83
+Zielona Góra,135,"Kshlerin, Ryan and Leuschke Pharma Plc",135
+Zirndorf,515,Doyle-Tillman Pharmaceutical Limited,517
+Zittau,569,"Hills, Stroman and Ernser Pharmaceutical Ltd",571
+Złotoryja,19,Fadel-West,19
+Zweibrücken,444,Lockman-Welch Pharmaceutical Limited,446
+Zwickau,747,Huel Inc Pharm,749
+Żychlin,62,"Yundt, Leuschke and Ward Pharmaceutical Ltd",62

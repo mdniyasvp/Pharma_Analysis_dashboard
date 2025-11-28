@@ -1,0 +1,241 @@
+﻿Product Class,Product Name,Product_ID
+Analgesics,Acelimus,64
+Analgesics,Afaxacin,42
+Analgesics,Aldevac,33
+Analgesics,Alemtuvatol Megalinum,59
+Analgesics,Alglutriptan,119
+Analgesics,Alimmethate Insudase,63
+Analgesics,Alpradipine,118
+Analgesics,Amcibax Amcikeran,113
+Analgesics,Amlominphen Dexanovate,215
+Analgesics,Ampysin,10
+Analgesics,Aquamycin Lacoran,156
+Analgesics,Atomorelin,171
+Analgesics,Betanem,196
+Analgesics,Clindaracil,96
+Analgesics,Dantolac Pazocor,142
+Analgesics,Dasagestin,225
+Analgesics,Dexacilin Triline,234
+Analgesics,Dexmebital Acanplan,178
+Analgesics,Diazemid Felcept,90
+Analgesics,Epzipitant,50
+Analgesics,Flutacerol,188
+Analgesics,Formolovir Amanferon,29
+Analgesics,Ionclotide,106
+Analgesics,Ketastadil,37
+Analgesics,Kinovatol,239
+Analgesics,Kiovax Tercorolac,52
+Analgesics,Lioletine Refliruvax,4
+Analgesics,Lovephilus,175
+Analgesics,Neuropogen Empibax,16
+Analgesics,Oxymotroban Fexoformin,5
+Analgesics,Paronium Atracustone,19
+Analgesics,Penitrana,58
+Analgesics,Proprabax,153
+Analgesics,Pulmodiol Adalaxime,226
+Analgesics,Sevotrana Tiafoxin,214
+Analgesics,Sumanazole,94
+Analgesics,Symbitrim,7
+Analgesics,Thionide,111
+Analgesics,Topifribrate,143
+Analgesics,Victomax,191
+Analgesics,Zonixamine Immulinum,73
+Analgesics,Zyvance,168
+Antibiotics,Abatatriptan,220
+Antibiotics,Acantaine,3
+Antibiotics,Adtiza Gammaluble,89
+Antibiotics,Algluconium Dorzofoxin,92
+Antibiotics,Antilamin Clinbital,123
+Antibiotics,Apronazol,184
+Antibiotics,Araxetine,161
+Antibiotics,Asparathasone Unipan,157
+Antibiotics,Aspinavir Silovance,231
+Antibiotics,Belavarix Benzabicin,216
+Antibiotics,Brimorix Amonine,240
+Antibiotics,Cephozumab Synmethate,238
+Antibiotics,Choriotrisin,2
+Antibiotics,Claricriptine Adaferol,141
+Antibiotics,Claripenem,223
+Antibiotics,Comzyme,32
+Antibiotics,Eproline,131
+Antibiotics,Fentatrol Rapatelase,133
+Antibiotics,Hydroxyprosyn,203
+Antibiotics,Imiformin Transmunex,109
+Antibiotics,Interfestar,232
+Antibiotics,Methiclotide,38
+Antibiotics,Nevanide Actozide,93
+Antibiotics,Nisorase,233
+Antibiotics,Pentastrin,60
+Antibiotics,Primapion,204
+Antibiotics,Pulmofine,145
+Antibiotics,Ranediol,95
+Antibiotics,Relenstrel Exurabine,51
+Antibiotics,Saprodeine Zanprosyn,23
+Antibiotics,Symbiroban,41
+Antibiotics,Tesnorphine Silotamine,212
+Antibiotics,Tetalamide,174
+Antibiotics,Thalilamide,211
+Antibiotics,Vibratosine Alemtrace,235
+Antimalarial,Abobozolid,46
+Antimalarial,Aclonuma,140
+Antimalarial,Adrecetam Barazoxane,135
+Antimalarial,Afluferon Entrarenone,165
+Antimalarial,Aggretisol,152
+Antimalarial,Albuterenone,227
+Antimalarial,Amamadin,68
+Antimalarial,Ampinonide,97
+Antimalarial,Arivac,193
+Antimalarial,Clinicilin Pentozone,229
+Antimalarial,Cogxone Levanide,54
+Antimalarial,Cyclovital,198
+Antimalarial,Dorzovorin Pentadarone,31
+Antimalarial,Doxivorin,150
+Antimalarial,Effigine Propraprex,129
+Antimalarial,Finanel,55
+Antimalarial,Halcifergen Nevazone,158
+Antimalarial,Halciramine,144
+Antimalarial,Interzide,125
+Antimalarial,Magneprex,98
+Antimalarial,Megenorphine,166
+Antimalarial,Microroban Afatigomar,173
+Antimalarial,Pitodomide,25
+Antimalarial,Propratecan,39
+Antimalarial,Relenvice,199
+Antimalarial,Requimadin,112
+Antimalarial,Sanctumine,49
+Antimalarial,Sodinel Olofribrate,213
+Antimalarial,Stelazolid,120
+Antimalarial,Syntheruvax Proracin,190
+Antimalarial,Temasone Thiobucil,44
+Antimalarial,Tetratanyl,27
+Antimalarial,Victomine,160
+Antimalarial,Xenaminphen,224
+Antimalarial,Zynosine,159
+Antipiretics,Abilovir Aprotasol,192
+Antipiretics,Aciprex,21
+Antipiretics,Acubulin,149
+Antipiretics,Afinitasol,14
+Antipiretics,Allomenda,167
+Antipiretics,Alpharolac,182
+Antipiretics,Amavirase,15
+Antipiretics,Aprerase,148
+Antipiretics,Argalazine Abostryl,65
+Antipiretics,Bexridol,107
+Antipiretics,Ceftatana Serolamide,138
+Antipiretics,Cordamectin Actolamin,237
+Antipiretics,Cortirodine Alimcline,189
+Antipiretics,Darlofen,208
+Antipiretics,Decidenu Galantrigine,117
+Antipiretics,Fentalac,172
+Antipiretics,Fosinofen,72
+Antipiretics,Ibrulinum,176
+Antipiretics,Imiderm Vibranovate,170
+Antipiretics,Immurenol Temarate,177
+Antipiretics,Ketamara Evogel,205
+Antipiretics,Kinenadryl,85
+Antipiretics,Lactubucil,147
+Antipiretics,Lansopril Acribax,86
+Antipiretics,Metapatch,134
+Antipiretics,Robapril,209
+Antipiretics,Secrelazine Insonamic,230
+Antipiretics,Sevoderm,219
+Antipiretics,Symdocet,78
+Antipiretics,Tacrodomide,124
+Antipiretics,Theopril,36
+Antipiretics,Tiaracil,137
+Antipiretics,Tracdomide,17
+Antipiretics,Travosoline Capolac,69
+Antipiretics,Zarostral,102
+Antiseptics,Abranatal Lysoprosate,100
+Antiseptics,Abtasol,200
+Antiseptics,Adalatamine,70
+Antiseptics,Adriafinil Ehtymara,101
+Antiseptics,Aggrakine,164
+Antiseptics,Albudazole Erobloc,194
+Antiseptics,Alisteride Pemidizem,122
+Antiseptics,Amphesirox,80
+Antiseptics,Androporin,71
+Antiseptics,Apromin,228
+Antiseptics,Atrabicin Alkerotec,12
+Antiseptics,Benzoprox,62
+Antiseptics,Biotasol Siloderm,53
+Antiseptics,Ceretosine,121
+Antiseptics,Choriogestrel,47
+Antiseptics,Ciclonazol,77
+Antiseptics,Cricane Acamsumab,218
+Antiseptics,Dantocept Ferurenone,20
+Antiseptics,Diaxolol,22
+Antiseptics,Diprolimus,139
+Antiseptics,Diprotaine,74
+Antiseptics,Docstryl Rivacin,180
+Antiseptics,Duraprazole Agalsixolol,115
+Antiseptics,Effidomide Evofribrate,116
+Antiseptics,Enzastryl,56
+Antiseptics,Factolamide,114
+Antiseptics,Ganineva Agenium,84
+Antiseptics,Ibruferon,202
+Antiseptics,Insozyme,83
+Antiseptics,Interfedox Pilobamol,179
+Antiseptics,Interfeferon Aspipex,128
+Antiseptics,Kinerinex,99
+Antiseptics,Lansostral Acgestin,67
+Antiseptics,Lovepion,201
+Antiseptics,Magnemunex,24
+Antiseptics,Malaxolol Aeroprosyn,26
+Antiseptics,Menogine,127
+Antiseptics,Novakyn Tracprox,18
+Antiseptics,Panpion,30
+Antiseptics,Proderal,108
+Antiseptics,Pulmogen Alitora,79
+Antiseptics,Quiniprosyn,163
+Antiseptics,Quixitriptan Alanesin,210
+Antiseptics,Ribabyclor,151
+Antiseptics,Sucprine Specbalamin,81
+Antiseptics,Travoloride,130
+Antiseptics,Ultrimax Ultriset,61
+Antiseptics,Zithrotrol,66
+Antiseptics,Zonitonin,154
+Mood Stabilizers,Acycnafine Microvate,217
+Mood Stabilizers,Acycpex,187
+Mood Stabilizers,Adideine,221
+Mood Stabilizers,Adriacaine,104
+Mood Stabilizers,Afretosine,146
+Mood Stabilizers,Agalsiline,236
+Mood Stabilizers,Alarudin Azarolac,181
+Mood Stabilizers,Angioparin Brimosumab,169
+Mood Stabilizers,Antaparin Varizyme,103
+Mood Stabilizers,Cephovelam,155
+Mood Stabilizers,Clinolan Pitoletra,82
+Mood Stabilizers,Dexmeprazole Transnuvia,186
+Mood Stabilizers,Ergomethate,35
+Mood Stabilizers,Exexone,207
+Mood Stabilizers,Exotropin Empizine,13
+Mood Stabilizers,Factofribrate,48
+Mood Stabilizers,Feruprazole,162
+Mood Stabilizers,Hemavate Spirolinum,206
+Mood Stabilizers,Hepavice,110
+Mood Stabilizers,Invisteride Diclomycin,34
+Mood Stabilizers,Lacoplex Hyaluvance,105
+Mood Stabilizers,Liomulin,197
+Mood Stabilizers,Lovapur,9
+Mood Stabilizers,Lovavatol Azelavarix,40
+Mood Stabilizers,Malavirine Alimdine,88
+Mood Stabilizers,Morphizolid Tianalin,8
+Mood Stabilizers,Palodizem,57
+Mood Stabilizers,Pazofenac,6
+Mood Stabilizers,Presetron,183
+Mood Stabilizers,Primatate Univatol,132
+Mood Stabilizers,Propralamide Dexlanzolam,45
+Mood Stabilizers,Raparidol,185
+Mood Stabilizers,Rebedase Aplencor,126
+Mood Stabilizers,Rositroban,195
+Mood Stabilizers,Solasteride,87
+Mood Stabilizers,Spiroderall,28
+Mood Stabilizers,Symbisine Prednimadin,136
+Mood Stabilizers,Testant,43
+Mood Stabilizers,Topipizole,1
+Mood Stabilizers,Topitaine,222
+Mood Stabilizers,Trazobalamin,11
+Mood Stabilizers,Trazozaprine,76
+Mood Stabilizers,Veratorol Ciclovatol,75
+Mood Stabilizers,Xenaderal,91
